@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CRUD de Produtos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>CRUD de Produtos</h1>
+
+    <section class="card">
+      <h2>Adicionar produto</h2>
+      <form id="createForm">
+        <label>Nome <input type="text" id="name" required></label>
+        <label>Preço (ex: 49.90) <input type="number" id="price" step="0.01" required></label>
+        <label>Descrição <textarea id="description"></textarea></label>
+        <button type="submit">Salvar</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Lista de produtos</h2>
+      <div id="productsList"></div>
+    </section>
+
+    <section class="card">
+      <h2>Consultar por ID</h2>
+      <form id="findForm">
+        <input type="number" id="findId" placeholder="Digite ID" required>
+        <button type="submit">Consultar</button>
+      </form>
+      <div id="productById"></div>
+    </section>
+  </div>
+
+  <script>
+    // altere para a URL do backend: ex: http://IP_VM_BACKEND:3000
+    const BACKEND_URL = 'http://BACKEND_IP_OR_DOMAIN:3000';
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
